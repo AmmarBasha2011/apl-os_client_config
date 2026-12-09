@@ -1,20 +1,20 @@
 {
-  "name": "os_client_config",
-  "package": "os-client-config",
-  "version": "1.0.0",
-  "title": "مكتبة os_client_config — مكتبة os_client_config للغة APL للغة APL",
-  "description": "مكتبة os_client_config للغة APL. كلمات عربية للغة APL تلف حزمة os_client_config.",
-  "entry": "os_client_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "os-client-config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "os_client_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-os_client_config"
+ "name": "os_client_config",
+ "package": "os-client-config",
+ "version": "1.0.0",
+ "title": "مكتبة os_client_config للغة APL",
+ "description": "مكتبة os_client_config للغة APL. كلمات عربية للغة APL تلف حزمة os_client_config.",
+ "entry": "os_client_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "os-client-config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "os_client_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-os_client_config"
 }
